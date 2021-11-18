@@ -4,3 +4,87 @@ http://gogs.myhexin.com/linzhengxu/sc_hsgtProject
 http://infra.myhexin.com/infra/docs/hxmui-doc/
 
 http://datav.iwencai.com/#/list
+
+
+{
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.detectIndentation": false,
+  "editor.tabSize": 2,
+  "editor.occurrencesHighlight": false,
+  "editor.selectionHighlight": false,
+  "highlight-matching-tag.highlightFromContent": true,
+  "workbench.statusBar.visible": true,
+  "search.followSymlinks": false,
+  "git.autorefresh": false,
+  "workbench.editor.enablePreview": false,
+  "editor.folding": true,
+  "javascript.implicitProjectConfig.experimentalDecorators": true,
+  "files.autoSave": "off",
+  "editor.formatOnSave": false,
+  "eslint.workingDirectories": ["./"],
+  "typescript.disableAutomaticTypeAcquisition": true,
+  "update.mode": "none",
+  "editor.minimap.enabled": false,
+  "terminal.integrated.rendererType": "dom",
+  "explorer.compactFolders": false,
+  "fileheader.Author": "dong.shaoqiang",
+  "workbench.enableExperiments": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "update.showReleaseNotes": false,
+  "cssrem.rootFontSize": 50,
+  "javascript.updateImportsOnFileMove.enabled": "never",
+  "emmet.triggerExpansionOnTab": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": false
+  },
+  "eslint.alwaysShowStatus": true,
+  "eslint.debug": true,
+  "eslint.format.enable": true,
+  "eslint.probe": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact",
+    "html",
+    "vue",
+    "react"
+  ],
+  "debug.node.autoAttach": "off",
+  "breadcrumbs.enabled": true,
+  "editor.renderWhitespace": "none",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.suggestSelection": "first",
+  "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+  "window.zoomLevel": 0,
+  "explorer.confirmDelete": false,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "emmet.syntaxProfiles": {
+    "vue-html": "html",
+    "vue": "html"
+  },
+  "files.associations": {
+    "*.vue": "html",
+    ".less": "less"
+  },
+  "emmet.includeLanguages": {
+    "vue": "html",
+    "vue-html": "html"
+  },
+  "css.validate": false,
+  "less.validate": true,
+  "scss.validate": true
+}
