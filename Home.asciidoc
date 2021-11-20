@@ -6,3 +6,8 @@ http://infra.myhexin.com/infra/docs/hxmui-doc/
 http://datav.iwencai.com/#/list
 
 http://datav.iwencai.com/#/
+
+
+
+
+172.19.12.138 gogs.myhexin.com
