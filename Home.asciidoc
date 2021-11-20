@@ -1,13 +1,4 @@
 Welcome to the notes wiki!
-http://gogs.myhexin.com/linzhengxu/sc_hsgtProject
-
-http://infra.myhexin.com/infra/docs/hxmui-doc/
-
 http://datav.iwencai.com/#/list
 
 http://datav.iwencai.com/#/
-
-
-http://gogs.myhexin.com/pc-fe/goods_stock_selection
-
-172.19.12.138 gogs.myhexin.com
