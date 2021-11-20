@@ -8,6 +8,6 @@ http://datav.iwencai.com/#/list
 http://datav.iwencai.com/#/
 
 
-
+http://gogs.myhexin.com/pc-fe/goods_stock_selection
 
 172.19.12.138 gogs.myhexin.com
