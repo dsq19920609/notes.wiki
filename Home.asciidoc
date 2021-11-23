@@ -18,3 +18,5 @@ http://datav.iwencai.com/#/
   /*autoprefixer:on*/
   overflow: hidden;
 }
+
+http://gogs.myhexin.com/pc-fe/goods_stock_selection
