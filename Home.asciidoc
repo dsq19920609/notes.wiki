@@ -22,3 +22,4 @@ http://datav.iwencai.com/#/
 http://gogs.myhexin.com/pc-fe/goods_stock_selection
 
 https://apigate-test.10jqka.com.cn/d/goods-stock-pick/goods/detail/query?good_code=S004451247
+https://vanish.myhexin.com/
