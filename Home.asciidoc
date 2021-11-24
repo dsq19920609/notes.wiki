@@ -4,20 +4,7 @@ http://datav.iwencai.com/#/list
 http://datav.iwencai.com/#/
 
 
-.ellipsis() { // 单行文本截取
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  overflow: hidden;
-}
-
-.mulEllipsis(@lineNum: 2) { // 多行文本截取，此样式IE下不显示'...'，因此单行文本截取用ellipsis
-  display: -webkit-box;
-  -webkit-line-clamp: @lineNum;
-  /*!autoprefixer:off*/
-  -webkit-box-orient: vertical;
-  /*autoprefixer:on*/
-  overflow: hidden;
-}
+http://software.myhexin.com/yapi/project/8592/interface/api/157822
 
 http://gogs.myhexin.com/pc-fe/goods_stock_selection
 
