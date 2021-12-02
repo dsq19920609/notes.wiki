@@ -1,30 +1,7 @@
-Welcome to the notes wiki!
-http://datav.iwencai.com/#/list
-
-http://datav.iwencai.com/#/
-
-
-http://software.myhexin.com/yapi/project/8592/interface/api/157822
-
-http://gogs.myhexin.com/pc-fe/goods_stock_selection
-
-https://apigate-test.10jqka.com.cn/d/goods-stock-pick/goods/detail/query?good_code=S004451247
-https://vanish.myhexin.com/
-
-<script src="//s.thsi.cn/js/m/eruda.js"></script>
-
-沪深港通前端正式环境已发布，入口https://eq.10jqka.com.cn/webpage/hsgt-project/index.html#/
-
-
-今日工作：
-修改HxmTable：
-1、阅读HxmTable源码，扩展功能添加floatTail配置属性，为ture时表示最后一列右边固定，这样就会第一列和最后一列固定，
-最后一列添加点击事件，该功能用户商品列表和产业列表展示页面
-2、支持自定义滚动吸附的距离，取值顺序: 属性配置 topInstance(rem或px px省略，都不传默认为0) > sessionStorage（topInstance） > 设置为0
-3、行点击事件和固定尾部点击事件(商品列表页面固定尾部点击是关注，商品列点击是跳转到商品详情页面)
-
-商品列表页面：
-使用上面的组件，展示商品列表和产业数据列表，支持滚动到底部自动加载，支持字段排序，写了一个根据数字正负显示红色和绿色的指令，但是在排序的时候会有问题，后面发现hxmui里面的一个指令v-hxmui-redgreen
-可以标识股票的涨跌幅为红色或者绿色，会给相应的标签添加class，因此比如最近价格和最近涨幅颜色一致，可以通过比较涨幅给最新价格添加primary-text和sub-text-green class即可
-
-商品列表剩余功能：搜索、查看我的关注，关注，如何去云存储获取用户的关注列表，如何判断用户是否为登录状态等
+1、过需求，确认具体的实现和存在的问题
+2、网络连接test1, 但是测试用户登录时，点击关注跳转到登录页面，登录后跳回页面，再点击关注，依然是未登录状态，经过
+排查，可能跟网络有关系，登录后，页面获取cookie为空，正常情况下，登录后cookie中会塞用户信息，但是现在没法获取到。
+3、我的关注页面，目前调用列表接口获取数据，后面接口完成换一下即可，包括空页面提示和未登录提示
+4、产品确定埋点方案，过具体的埋点
+5、商品搜索页面
+6、目前网页获取客户端信息有点问题
