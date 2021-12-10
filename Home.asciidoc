@@ -1,7 +1,83 @@
-1、过需求，确认具体的实现和存在的问题
-2、网络连接test1, 但是测试用户登录时，点击关注跳转到登录页面，登录后跳回页面，再点击关注，依然是未登录状态，经过
-排查，可能跟网络有关系，登录后，页面获取cookie为空，正常情况下，登录后cookie中会塞用户信息，但是现在没法获取到。
-3、我的关注页面，目前调用列表接口获取数据，后面接口完成换一下即可，包括空页面提示和未登录提示
-4、产品确定埋点方案，过具体的埋点
-5、商品搜索页面
-6、目前网页获取客户端信息有点问题
+{
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.detectIndentation": false,
+  "editor.tabSize": 2,
+  "editor.occurrencesHighlight": false,
+  "editor.selectionHighlight": false,
+  "highlight-matching-tag.highlightFromContent": true,
+  "workbench.statusBar.visible": true,
+  "search.followSymlinks": false,
+  "git.autorefresh": false,
+  "workbench.editor.enablePreview": false,
+  "editor.folding": true,
+  "javascript.implicitProjectConfig.experimentalDecorators": true,
+  "files.autoSave": "off",
+  "editor.formatOnSave": false,
+  "eslint.workingDirectories": ["./"],
+  "typescript.disableAutomaticTypeAcquisition": true,
+  "update.mode": "none",
+  "editor.minimap.enabled": false,
+  "terminal.integrated.rendererType": "dom",
+  "explorer.compactFolders": false,
+  "fileheader.Author": "dong.shaoqiang",
+  "workbench.enableExperiments": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "update.showReleaseNotes": false,
+  "cssrem.rootFontSize": 100,
+  "javascript.updateImportsOnFileMove.enabled": "never",
+  "emmet.triggerExpansionOnTab": true,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": false
+  },
+  "eslint.alwaysShowStatus": true,
+  "eslint.debug": true,
+  "eslint.format.enable": true,
+  "eslint.probe": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact",
+    "html",
+    "vue",
+    "react"
+  ],
+  "debug.node.autoAttach": "off",
+  "breadcrumbs.enabled": true,
+  "editor.renderWhitespace": "none",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.suggestSelection": "first",
+  "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+  "window.zoomLevel": 0,
+  "explorer.confirmDelete": false,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "emmet.syntaxProfiles": {
+    "vue-html": "html",
+    "vue": "html"
+  },
+  "files.associations": {
+    "*.vue": "html",
+    ".less": "less"
+  },
+  "emmet.includeLanguages": {
+    "vue": "html",
+    "vue-html": "html"
+  },
+  "css.validate": false,
+  "less.validate": true,
+  "scss.validate": true,
+  "editor.fontSize": 13
+}
